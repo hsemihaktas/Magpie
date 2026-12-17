@@ -8,7 +8,7 @@
 Instagram, X ve Threads'ten istediğin postları koleksiyonlarına sessizce kaydet,
 web arayüzünden dilediğin zaman gözat. Paylaş, ortak çalış, yorum bırak.
 
-🌐 **[magpie-archive.vercel.app](https://magpie-archive.vercel.app)** — Hemen dene!
+**Canlı demo kapatıldı.** Kaynak kodu ve kurulum adımları bu depoda yer alıyor.
 
 [English](README-EN.md)
 
